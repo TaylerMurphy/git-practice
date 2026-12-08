@@ -34,5 +34,5 @@
 
 
 
-!\[Мой проект](screenshot.png)
+!\[Моя картинка](screenshot.png)
 
